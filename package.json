@@ -1,0 +1,16 @@
+{
+  "name": "@instago/mapper",
+  "version": "1.0.1",
+  "description": "Module mapper",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "mapper"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>mapper Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/mapper - V8 module</h1>
+      <p class="intro">module/mapper - V8 module</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <p>module/mapper - V8 module</p>
+<p>Mapper is a small helper module intended for simple, repeatable workflows where you want a stable entry point for mapping behavior without custom glue code. It is designed to be called from flows and scripts and to keep your steps tidy; see https://instago.ai for the broader platform context.</p>
+<h2>Technical reference</h2>
+<p>Exports:</p>
+<ul>
+<li>example(args) -&gt; { ok, args }</li>
+</ul>
+<p>Usage:</p>
+<pre class="code"><code>
+const mapper = require(&#x27;mapper@latest&#x27;);
+const res = mapper.example({ hello: &#x27;world&#x27; });
+</code></pre>
+<p>Configuration:</p>
+<ul>
+<li>No module configuration or env keys are required.</li>
+</ul>
+<p>Examples:</p>
+<pre class="code"><code>
+const mapper = require(&#x27;mapper@latest&#x27;);
+
+const result = mapper.example({ input: { a: 1 } });
+if (!result || !result.ok) {
+  console.error(&#x27;mapper.example failed&#x27;);
+} else {
+  console.log(&#x27;mapper.example ok:&#x27;, result.args);
+}
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
